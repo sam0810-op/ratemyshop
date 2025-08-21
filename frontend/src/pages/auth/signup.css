@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h2 {
+    text-align: center;
+    position: relative;
+    color: blue;
+    font-size: 25px;
+}
+
+#container {
+    height: auto;                /* allow it to grow with content */
+    min-height: 500px;           /* set a taller minimum height */
+    width: 450px;                /* increase the width */
+    border: 1px solid gray;
+    background-color: lightgrey;
+    text-align: center;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px darkgray;
+    padding: 30px 20px;          /* add spacing inside */
+}
+
+.user-input {
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: left;
+    margin-left: 50px;
+    font-size: 15px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border-radius: 4px;
+    height: 25px;
+    width: 150px;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 3px 5px rgb(26, 1, 49);
+    margin-top: 30px;
+    margin-left: 50px;
+}
+
+button:hover {
+    background-color: navy;
+    cursor: pointer;
+    width: 180px;
+}
+
+p {
+    margin-top: 30px;
+    font-size: 16px;
+    color: gray;
+}
+
+span {
+    color: blue;
+}
+
+span:hover {
+    color: red;
+}
+
+input,
+textarea {
+    width: 250px;
+    height: 30px;
+    border-radius: 4px;
+    border: 1px solid black;
+    margin-top: 5px;
+}
+
+textarea {
+    height: 60px;
+    width: 400px;
+}
+
+input:hover,
+textarea:hover {
+    background-color: rgb(188, 178, 178);
+    cursor: pointer;
+    color: black;
+}
+
+.app-title{
+     margin-top: -80px;
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    font-family: "Georgia", "Times New Roman", serif;
+    color: #1e3c72;
+    
+   
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+    animation: fadeInDown 1.2s ease-in-out;
+}
+#role{
+    margin-left: 180px;
+}
+.select{
+    margin-left: 100px;
+    margin-top: 10px;
+    width: 200px;
+    height: 35px;
+}

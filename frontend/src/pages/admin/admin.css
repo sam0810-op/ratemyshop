@@ -1,0 +1,195 @@
+/* Basic Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+}
+
+/* Dashboard container */
+.admin-dashboard {
+  max-width: 1400px;
+  margin: 40px auto;
+  padding: 25px 30px;
+  background-color: #fff;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+/* Heading */
+.admin-dashboard h1 {
+  text-align: center;
+  color: #764ba2;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+}
+
+/* Logout Button */
+.admin-dashboard > button {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  padding: 12px 22px;
+  background-color: #ff4d4f;   /* Red for visibility */
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  border-radius: 0;  /* Sharp edges */
+  transition: all 0.3s ease;
+  margin-top: -2px;
+ 
+
+  /* Flexbox centering */
+  display: flex;
+  justify-content: center;  /* Horizontal center */
+  align-items: center;      /* Vertical center */
+  text-align: center;
+}
+
+
+.admin-dashboard > button:hover {
+  background-color: #e04344;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.admin-dashboard > button:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Stats cards */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.stats p {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 25px 30px;
+  min-width: 200px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.stats p:hover {
+  transform: translateY(-5px);
+}
+
+/* Filter panel */
+.filters {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+  background-color: #f7f7f7;
+  padding: 20px 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  border-radius: 0; /* Sharp edges for consistency */
+}
+
+.filters input,
+.filters select {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  border-radius: 0; /* Sharp edges */
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #764ba2;
+  box-shadow: 0 0 8px rgba(118, 75, 162, 0.3);
+}
+
+/* Apply Filters Button */
+.filters button {
+  padding: 10px 18px;
+  background-color: #764ba2;  
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+  border-radius: 0;  /* Sharp edges */
+  text-align: center; /* Center text */
+  transition: all 0.3s ease;
+}
+
+.filters button:hover {
+  background-color: #667eea;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 15px rgba(0,0,0,0.2);
+}
+
+.filters button:active {
+  transform: translateY(0);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+  border: 1px solid #ccc; /* Border for sharp look */
+}
+
+thead {
+  background-color: #764ba2;
+  color: #fff;
+}
+
+th, td {
+  padding: 15px 20px;
+  text-align: center; /* Center all table text */
+  font-size: 14px;
+  border: 1px solid #ccc; /* Sharp edges */
+}
+
+tbody tr {
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f4f4f4;
+}
+
+tbody tr:hover {
+  background-color: #e8d9f7;
+  transform: scale(1.02);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .stats {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .filters button {
+    width: 100%;
+  }
+}

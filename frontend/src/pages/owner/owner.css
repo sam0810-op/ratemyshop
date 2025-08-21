@@ -1,0 +1,87 @@
+.owner-dashboard {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  font-family: 'Inter', sans-serif;
+  position: relative;
+}
+
+.owner-dashboard h1 {
+  text-align: left;
+  color: #764ba2;
+  margin-bottom: 25px;
+  font-size: 27px;
+}
+
+/* Logout button */
+.logout-btn {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  padding: 12px 20px;
+  background: #ff4d4f;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+.logout-btn:hover { background: #e04344; transform: translateY(-2px); }
+.logout-btn:active { transform: translateY(0); }
+
+/* Password update */
+.password-update {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.password-update input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  width: 200px;
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+.password-update input:focus { border-color: #764ba2; box-shadow: 0 0 8px rgba(118,75,162,0.3); }
+
+.password-update button {
+  padding: 10px 18px;
+  background: #764ba2;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+.password-update button:hover { background: #667eea; transform: translateY(-2px); }
+.password-update button:active { transform: translateY(0); }
+
+.password-msg { margin-top: 5px; color: green; font-weight: 600; }
+
+/* Store Info */
+.store-info {
+  margin-bottom: 25px;
+}
+.store-info h2 { color: #764ba2; }
+.store-info p { margin: 5px 0; }
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 12px 18px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+thead { background: #764ba2; color: #fff; }
+tbody tr:nth-child(even) { background: #f4f4f4; }
+tbody tr:hover { background: #e8d9f7; transform: scale(1.01); transition: 0.2s; }
